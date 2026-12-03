@@ -51,9 +51,6 @@ Then run the notebook in Jupyter, or copy the code into a script.
 
 Python, NumPy, Pillow, imageio
 
-## Credits
-
-Photo: [name of photographer or source, link]
 
 ## License
 
